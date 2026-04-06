@@ -1,0 +1,41 @@
+ body {
+        font-family: Arial;
+        height: 100vh;
+        background: #f2f2f2;
+      }
+      .container {
+        padding: 20px;
+        border-radius: 10px;
+        width: 300px;
+      }
+      .sirappu {
+        display: block;
+        visibility: hidden;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 300px;
+      }
+
+      .error {
+        color: red;
+        font-size: 12px;
+      }
+      .success input {
+        border: 2px solid green;
+      }
+      .error input {
+        border: 2px solid red;
+      }
+      .alert-box {
+        display: none;
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        padding: 15px 20px;
+        color: white;
+        border-radius: 5px;
+        font-weight: bold;
+        z-index: 1000;
+      }
+    
